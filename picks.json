@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-28T14:18:26-05:00",
+ "generatedAt": "2026-11-28T16:14:00-05:00",
  "picks": [
   {
    "id": "nhl-20261112-mtl-bos",
@@ -811,8 +811,8 @@
    "odds": 142,
    "odds_format": "american",
    "confidence": "high",
-   "reasoning_en": "Self-estimated 46% vs ~39.8% market-implied (+142) — about +6.2 points of edge. Washington won both meetings this season, by 9 and by 20; Orlando are missing Banchero, Isaac, Penda and Porter Jr., while Washington's top six scorers are all available.",
-   "reasoning_zh": "自估46%对市场去水约39.8%（+142），错价约+6.2点。奇才本季两次交锋全胜，赢9分和20分；魔术缺班凯罗、艾萨克、彭达、波特，奇才前六得分手全部可用。",
+   "reasoning_en": "Self-estimated 46% vs ~39.8% market-implied (+142) — about +6.2 points of edge. Washington won both meetings this season, by 9 and by 20; Orlando are missing Banchero, Isaac, Penda and Porter Jr., while Washington's top six scorers are all available. [Line watch 2026-11-28 16:14 EST FINAL SWEEP: moneyline consensus ~+142 (Action Network +142, Bleacher Report +142, DraftKings +145, FanDuel +148, BetMGM +140) vs +142 published - essentially unchanged, below the 20-pt threshold; spread still +3.5 (-104/-105) consensus, unchanged. Market de-juiced now ~39.7% vs our 46% - edge ~+6.3 pts, still above the 4-pt A-grade line. Injury report confirms the board: Banchero (ankle), Isaac (knee), Penda (hamstring) and Porter Jr. (conditioning) all OUT for Orlando as expected; Anthony Black (back) is questionable - if he sits, it helps Washington further. Washington's top six scorers all available; Vukcevic, Champagnie, Beekman and Watkins out (depth only). Official starting lineups not yet released (expected ~16:30). Pick stands - execute per the morning board. This is the final sweep for this game.]",
+   "reasoning_zh": "自估46%对市场去水约39.8%（+142），错价约+6.2点。奇才本季两次交锋全胜，赢9分和20分；魔术缺班凯罗、艾萨克、彭达、波特，奇才前六得分手全部可用。【16:14盯盘更正（终扫）：独赢共识约+142（Action Network +142、Bleacher Report +142、DraftKings +145、FanDuel +148、BetMGM +140），与早盘+142基本持平，未达20点阈值；让分仍+3.5（-104/-105）共识未动。市场去水现约39.7%，自估46%，错价约+6.3点，仍在4点A级线之上。伤病报告与早盘一致：魔术班凯罗（脚踝）、艾萨克（膝）、彭达（腿筋）、波特（体能调整）全部缺阵；安东尼·布莱克（背部）出战成疑，若缺阵对我们更利。奇才前六得分手全部可用；武克切维奇、尚帕尼、比克曼、沃特金斯缺阵（轮换层级）。官方首发名单尚未公布（预计约16:30）。推荐不变，照原单执行。本场终扫完毕。】",
    "status": "pending",
    "score": null
   },
