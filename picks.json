@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-28T12:24:00-05:00",
+ "generatedAt": "2026-11-28T14:18:26-05:00",
  "picks": [
   {
    "id": "nhl-20261112-mtl-bos",
@@ -862,8 +862,8 @@
    "odds": -153,
    "odds_format": "american",
    "confidence": "high",
-   "reasoning_en": "Conditional — counts only if Jake Oettinger is confirmed as Dallas's starting goalie, otherwise void. Self-estimated 63% vs ~58.1% market-implied (-153) — about +4.9 points of edge. Oettinger .912/2.07 vs Vejmelka .867/3.23; Utah are missing Schmaltz, Schmidt, Marino and Carcone and are on the second night of a back-to-back after an overtime win.",
-   "reasoning_zh": "条件单：奥廷格确认首发才成立，否则作废。自估63%对市场去水约58.1%（-153），错价约+4.9点。奥廷格.912/2.07对维梅尔卡.867/3.23；犹他缺施马尔茨、施密特、马里诺、卡尔科内，且背靠背第二场。",
+   "reasoning_en": "Conditional — counts only if Jake Oettinger is confirmed as Dallas's starting goalie, otherwise void. Self-estimated 63% vs ~58.1% market-implied (-153) — about +4.9 points of edge. Oettinger .912/2.07 vs Vejmelka .867/3.23; Utah are missing Schmaltz, Schmidt, Marino and Carcone and are on the second night of a back-to-back after an overtime win. [Line watch 2026-11-28 14:14 EST: Jake Oettinger CONFIRMED to start (Stars' game-day guide on nhl.com; Stars radio analyst Bruce LeVine) — the condition is MET, so the pick is LIVE, not void. Moneyline consensus ~-153 (Action Network -150, DraftKings -155, StatMuse -153), unchanged from -153 published. Market de-juiced ~58.1% vs our 63% — edge still ~+4.9 pts, above the 4-pt A-grade line. Utah are expected to start Sebastian Cossa, not Vejmelka (.867) — Cossa has been the better goalie this season, so the goalie gap narrows a touch; final call at the 19:14 sweep once Utah's starter is confirmed. Schmaltz, Schmidt, Marino and Carcone still out for Utah as expected. Pick stands — execute per the morning board.]",
+   "reasoning_zh": "条件单：奥廷格确认首发才成立，否则作废。自估63%对市场去水约58.1%（-153），错价约+4.9点。奥廷格.912/2.07对维梅尔卡.867/3.23；犹他缺施马尔茨、施密特、马里诺、卡尔科内，且背靠背第二场。【14:14盯盘更正：奥廷格确认首发（星队官网比赛日指南；星队电台分析师布鲁斯·莱文）——条件成立，本单有效、不是作废。独赢共识约-153（Action Network -150、DraftKings -155、StatMuse -153），与早盘-153持平。市场去水约58.1%，自估63%，错价仍约+4.9点，在4点A级线之上。犹他门将预计为科萨而非维梅尔卡（.867），科萨本季表现更好，门将差距会收窄一点；19:14终扫等犹他门将确认后再定最终自估。犹他施马尔茨、施密特、马里诺、卡尔科内仍缺阵，与预期一致。推荐不变，照原单执行。】",
    "status": "pending",
    "score": null
   }
