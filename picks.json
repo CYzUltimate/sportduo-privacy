@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-28T23:02:16-05:00",
+ "generatedAt": "2026-11-29T16:15:00-05:00",
  "picks": [
   {
    "id": "nhl-20261114-edm-tor",
@@ -812,6 +812,50 @@
    "reasoning_zh": "条件单：奥廷格确认首发才成立，否则作废。自估63%对市场去水约58.1%（-153），错价约+4.9点。奥廷格.912/2.07对维梅尔卡.867/3.23；犹他缺施马尔茨、施密特、马里诺、卡尔科内，且背靠背第二场。【14:14盯盘更正：奥廷格确认首发（星队官网比赛日指南；星队电台分析师布鲁斯·莱文）——条件成立，本单有效、不是作废。独赢共识约-153（Action Network -150、DraftKings -155、StatMuse -153），与早盘-153持平。市场去水约58.1%，自估63%，错价仍约+4.9点，在4点A级线之上。犹他门将预计为科萨而非维梅尔卡（.867），科萨本季表现更好，门将差距会收窄一点；19:14终扫等犹他门将确认后再定最终自估。犹他施马尔茨、施密特、马里诺、卡尔科内仍缺阵，与预期一致。推荐不变，照原单执行。】【19:47盯盘更正（终扫）：独赢共识约-150/-152（Action Network -150、Fantasy Alarm -150（18:24）、Bleacher Nation -152、Dunkel -155、StatMuse -153），较早盘-153仅漂移1-3点、未达20点阈值；本单无让分块。市场去水现约57.8%，自估63%，错价约+5.2点，仍在4点A级线之上。门将：星队奥廷格确认首发（星队官网比赛日指南）——条件成立，本单有效、不是作废。犹他门将科萨获5家庄市确认、多家一致预计首发（nhl.com、Action Network），顶替维梅尔卡（.867）——科萨（.880，-4.4 GSAx）让门将差距收窄一点，自估下修至约62%、错价约+4.2点，仍在4点线之上但偏软；科萨的官方热身确认尚未见报。犹他施马尔茨、施密特、马里诺、卡尔科内仍缺阵，与预期一致；无新核心伤停。推荐不变，照原单执行。本场终扫完毕。】",
    "status": "won",
    "score": "7-4"
+  },
+  {
+   "id": "soc-20261129-juventus-como-serie-a",
+   "sport": "soccer",
+   "league": "serie-a",
+   "home_team": "Como 1907",
+   "away_team": "Juventus",
+   "start_time": "2026-11-29T14:45:00",
+   "market": "moneyline",
+   "selection": "Como 1907",
+   "odds": -108,
+   "odds_format": "american",
+   "confidence": "high",
+   "reasoning_en": "Our 52.5% vs market ~45.2% (de-juiced), +7.3 pts raw edge — injury-driven, halved per rule to ~+5.3 pts, still above the line. Juventus are missing Yildiz, Locatelli and Thuram (plus Grabara) and played in Europe on Thursday with only 3 days' rest; Como are 5th, unbeaten in five at home (4-1-0) and rested. [09:36 EST update: Juventus confirm Yildiz, Thuram, Locatelli and Gonzalez all out; Kalulu back in the squad. Como's Caqueret, Addai and Diao are back available. Pick stands.] [Line watch 2026-11-29 11:20 EST: moneyline corrected +108 -> -108 (consensus; WagerBird 52-book consensus -105, DraftKings -115, FanDuel -110, BetMGM -111, Caesars -109, Fanatics -105, Pinnacle -104). Market de-juiced now ~49% vs our 52.5% - raw edge ~+3.5 pts, halved per the injury rule to ~+1.8 pts, below the 4-pt A-grade line. Value thin at this price - recommend abandoning, pending user's call. No new injury news: Juventus squad confirmed as at 09:36 (Yildiz, Thuram, Locatelli, Gonzalez out; Kalulu and Zhegrova back); Como's Caqueret, Addai and Diao back available. Final sweep at the 13:45/14:14 round.]",
+   "reasoning_zh": "自估52.5%对市场去水约45.2%，原始错价+7.3点；伤缺驱动部分按规矩减半后约+5.3点，过线。尤文缺伊尔迪兹、洛卡特利、图拉姆（另有格拉巴拉），周四刚踢欧联只休3天；科莫联赛第5、主场5场不败、以逸待劳。【09:36更新：尤文伊尔迪兹/图拉姆/洛卡特利/冈萨雷斯确认缺阵，卡卢卢回归大名单；科莫卡克雷/阿代/迪奥恢复可出战。照原单。】【11:20盯盘更正：独赢赔率 +108 → -108（共识；WagerBird 52家共识-105、DraftKings -115、FanDuel -110、BetMGM -111、Caesars -109、Fanatics -105、Pinnacle -104）。市场去水现约49%，自估52.5%，原始错价约+3.5点，伤缺驱动按规矩减半后约+1.8点，跌破4点A级线，当前价价值已薄，建议放弃，等用户定夺。无新伤停消息：尤文大名单与09:36一致（伊尔迪兹/图拉姆/洛卡特利/冈萨雷斯缺阵，卡卢卢与热格罗瓦回归）；科莫卡克雷/阿代/迪奥恢复可出战。终扫在13:45/14:14那轮。】",
+   "status": "pending",
+   "score": null
+  },
+  {
+   "id": "nba-20261129-denver-toronto",
+   "sport": "nba",
+   "league": "nba",
+   "home_team": "Toronto Raptors",
+   "away_team": "Denver Nuggets",
+   "start_time": "2026-11-29T18:00:00",
+   "market": "moneyline",
+   "selection": "Denver Nuggets",
+   "odds": -148,
+   "odds_format": "american",
+   "confidence": "high",
+   "reasoning_en": "Our 66% vs market 60.1% (de-juiced), +5.9 pts edge: Toronto are without Barrett (20.9 ppg) and Leonard, with Quickley, Murray-Boyles and Walter questionable, and are 3-7 at home; Denver are 11-6, 6-2 on the road, with a full rotation. If all three questionable Raptors play, our read slips to ~62% and the edge to ~+2 pts. [Line watch 2026-11-29 16:14 EST: moneyline corrected -169 -> -148 (consensus; Action Network -148, SportsHub -147, DraftKings -148, FanDuel -152/-154, Hard Rock -160, Pinnacle -156). Market de-juiced now ~57.3% vs our 66% - edge now ~+8.7 pts, still above the 4-pt A-grade line - the drift is toward a longer price, so value improved. Pick stands. Spread consensus now -3.0 (DraftKings/Hard Rock -2.5, FanDuel/BetMGM -3.5) vs -3.5 (-106) published, a 0.5-pt move, below the 1.0-pt threshold - spread block unchanged. Quickley, Murray-Boyles and Walter still questionable on the official NBA injury report (Nov 28, 8 PM ET) - no resolution yet; Barrett and Leonard out as priced. Even if all three questionable Raptors play, our read slips to ~62% and the edge to ~+4.7 pts, still above the line. Final sweep at the 17:14 round.]",
+   "reasoning_zh": "自估66%对市场去水60.1%，错价+5.9点：猛龙缺巴雷特（场均20.9分）与莱昂纳德，奎克利、穆雷-博伊尔斯、沃尔特存疑，主场仅3胜7负；掘金11胜6负、客场6胜2负、阵容齐整。三名存疑球员若全部出战，自估下修至约62%、错价剩约+2点。【16:14盯盘更正：独赢赔率 -169 → -148（共识；Action Network -148、SportsHub -147、DraftKings -148、FanDuel -152/-154、Hard Rock -160、Pinnacle -156）。市场去水现约57.3%，自估66%，错价约+8.7点，仍在4点A级线之上——赔率往长了走，价值反而更好，推荐不变。让分共识现-3.0（DraftKings/Hard Rock -2.5、FanDuel/BetMGM -3.5），较早盘-3.5（-106）仅移动0.5分、未达1.0分阈值，让分块不变。奎克利、穆雷-博伊尔斯、沃尔特仍列存疑（NBA官方伤病报告11月28日20:00），尚未落定；巴雷特与莱昂纳德缺阵与早盘一致。即使三名存疑球员全部出战，自估下修至约62%、错价仍约+4.7点，仍过线。终扫在17:14那轮。】",
+   "status": "pending",
+   "score": null,
+   "spread": {
+    "selection": "Denver Nuggets",
+    "line": -3.5,
+    "odds": -106,
+    "fair_line": -5.0,
+    "cover_prob": 55,
+    "note_en": "Market spread Nuggets -3.5 (-106, consensus) vs our fair line -5.0 (derived from the 66% win estimate, normal margin model sd~12); cover estimate 55%. Spread data - tracked separately from the moneyline record.",
+    "note_zh": "市场让分盘掘金-3.5（-106，共识）对我们的公允让分-5.0（由自估66%胜率换算，正态分差模型sd约12），过盘概率估55%。让分数据单独跟踪，不计入独赢战绩。",
+    "status": "pending"
+   }
   }
  ],
  "record": {
