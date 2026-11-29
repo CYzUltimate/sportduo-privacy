@@ -1,61 +1,7 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-28T19:50:00-05:00",
+ "generatedAt": "2026-11-28T23:02:16-05:00",
  "picks": [
-  {
-   "id": "nhl-20261112-mtl-bos",
-   "sport": "nhl",
-   "league": "nhl",
-   "home_team": "Boston Bruins",
-   "away_team": "Montreal Canadiens",
-   "start_time": "2026-11-12T19:00:00",
-   "market": "moneyline",
-   "selection": "Boston Bruins",
-   "odds": -125,
-   "odds_format": "american",
-   "confidence": "medium",
-   "reasoning_en": "Our 58% vs market 53.2% (de-juiced), +4.8 pts edge: Atlantic leaders Boston are +27 on goal difference vs Montreal's +7; the Canadiens' PDO sits at 1.068 and top defenceman Matheson is out. Thin call - a 56% read would cut the edge to +2.8. [Line watch 2026-11-12 13:15 EST: Canadiens announced Mike Matheson RETURNS tonight (out since Oct 27, lower-body) — the 'Matheson is out' leg of the edge is gone; a ~56% read puts the edge at ~+2.8 pts, below the 4-pt A-grade line. Value thin — recommend abandoning at this price, pending user's call. Moneyline unchanged at -125 consensus; puck line still -1.5 (+195). Fowler confirmed to start for MTL; Suzuki/Evans (therapy day) both travelled and are in the projected lineup.]",
-   "reasoning_zh": "自估58%对市场去水53.2%，错价+4.8点：棕熊大西洋头名、净胜球+27对加拿大人+7；加拿大人PDO 1.068处高位，头号后卫马瑟森缺阵。压线单——自估若下修至56%错价只剩+2.8点。【13:15盯盘更正：加拿大人官方宣布头号后卫马瑟森今晚复出（自10月27日下肢伤缺阵至今）——早盘'马瑟森缺阵'这一条已不成立；自估下修至约56%则错价约+2.8点，跌破4点A级线，价值已薄，建议放弃，等用户定夺。独赢共识仍-125、让分仍-1.5（+195），盘口未动。蒙特利尔门将福勒确认首发；苏祖基/埃文斯（理疗日）均随队出征、在预计阵容中。】",
-   "status": "lost",
-   "score": "2-5",
-   "spread": {
-    "selection": "Boston Bruins",
-    "line": -1.5,
-    "odds": 195,
-    "fair_line": null,
-    "cover_prob": 31,
-    "note_en": "Market puck line -1.5 (+195) vs our cover estimate 31% (derived from the 58% win estimate: ~53% of wins come by 2+ goals including empty-netters, so 0.58 x 0.53). The moneyline edge does not fully carry to the puck line at this price. Spread data - tracked separately from the moneyline record.",
-    "note_zh": "市场让分盘棕熊 -1.5（+195），我们的过盘概率估31%（由自估58%胜率换算：约53%的胜场赢2球以上，含空门球，0.58×0.53）。独赢的错价并未完全传导到让分盘。让分数据单独跟踪，不计入独赢战绩。",
-    "status": "lost"
-   }
-  },
-  {
-   "id": "nba-20261113-nyk-ind",
-   "sport": "nba",
-   "league": "nba",
-   "home_team": "Indiana Pacers",
-   "away_team": "New York Knicks",
-   "start_time": "2026-11-13T19:00:00",
-   "market": "moneyline",
-   "selection": "New York Knicks",
-   "odds": -324,
-   "odds_format": "american",
-   "confidence": "high",
-   "reasoning_en": "Our 76% vs market 70.0% (de-juiced), +6.0 pts edge: fully healthy New York (league-best defense, 103.5 ppg allowed; Towns on 11 straight double-doubles) visit an Indiana side without Haliburton (hamstring), 1-5 at home and 4-8 without him. numberFire agrees at 76.89%. Thin spot if our read slips to 74% (+4.0, still over the line); Nesmith playing would shave ~1 pt. [Line watch 2026-11-13 13:17 EST: moneyline corrected -270 -> -324 (consensus; VegasInsider -324, Gridiron -325, FanDuel -335, DraftKings -337, BetMGM -325); spread moved -7.5 (-103) -> -8.5 (-110). Market de-juiced now ~73.4% vs our 76% — edge now +2.6 pts, below the 4-pt A-grade line. Value thin at this price — recommend abandoning, pending user's call. Nesmith still questionable (right knee soreness), no decision yet; Haliburton out as expected; McConnell probable; Knicks fully healthy.] [Line watch 2026-11-13 18:18 EST FINAL SWEEP: moneyline consensus ~-330 (FanDuel -335, DraftKings -337, BetMGM -325) vs -324 at 13:17 — a 6-pt drift, below the 20-pt threshold; spread unchanged at -8.5 (-110). Nesmith (knee) is AVAILABLE and will start (Rotoworld, 18:04 EST); McConnell also available; Knicks fully healthy. Per the morning board, Nesmith playing shaves ~1 pt off our read to ~75%; market de-juiced now ~74.0% — edge now ~+1.0 pt, below the 4-pt A-grade line. Value thin — recommend abandoning, pending user's call. Full official starting lineups not yet released (expected ~18:30).] [Settled 2026-11-13 23:00 EST: lost 104-106 at Indiana; two line watches (13:17/18:18 EST) had flagged the edge at ~+1.0 pt and recommended abandoning; no user reply, settled per the morning board.]",
-   "reasoning_zh": "自估76%对市场去水70.0%，错价+6.0点：全员健康的尼克斯（防守联盟最硬、场均仅失103.5分，唐斯连续11场两双）客场打缺哈利伯顿、主场1胜5负的步行者（无哈利伯顿4胜8负）。numberFire交叉验证76.89%，与自估一致。压线提示：自估若下修至74%错价剩+4.0点（仍过线）；内史密斯若出战削约1点。【13:17盯盘更正：独赢赔率 -270 → -324（共识；VegasInsider -324、Gridiron -325、FanDuel -335、DraftKings -337、BetMGM -325）；让分 -7.5（-103）→ -8.5（-110）。市场去水现约73.4%，自估76%，错价+2.6点，跌破4点A级线，当前价价值已薄，建议放弃，等用户定夺。内史密斯仍存疑（右膝酸痛）、未定；哈利伯顿如预期缺阵；麦康奈尔大概率出战；尼克斯全员健康。】【18:18盯盘更正（终扫）：独赢共识约-330（FanDuel -335、DraftKings -337、BetMGM -325），较13:17的-324仅漂移6点、未达20点阈值；让分仍-8.5（-110）未动。内史密斯（右膝）确认可出战且首发（Rotoworld，18:04）；麦康奈尔亦可出战；尼克斯全员健康。按早盘口径，内史密斯出战自估下修约1点至~75%，市场去水现约74.0%，错价约+1.0点，仍在4点A级线之下，价值已薄，建议放弃，等用户定夺。官方首发名单尚未公布（预计约18:30）。】【2026-11-13 23:00复盘结算：104-106客负步行者；13:17/18:18两轮盯盘已提示错价约+1.0点、建议放弃，未见用户回复，按早盘原单结算。】",
-   "status": "lost",
-   "score": "106-104",
-   "spread": {
-    "selection": "New York Knicks",
-    "line": -8.5,
-    "odds": -110,
-    "fair_line": -8.5,
-    "cover_prob": 53,
-    "note_en": "Market spread Knicks -7.5 (-103, consensus across FanDuel/DraftKings/VegasInsider) vs our fair line -8.5 (derived from the 76% win estimate, normal margin model sd~12); cover estimate 53%. Caution: New York are 4-7 ATS this season and have failed to cover in each of their last four night games at Gainbridge Fieldhouse. Spread data - tracked separately from the moneyline record. [Line watch 2026-11-13 13:17 EST: spread moved -7.5 (-103) -> -8.5 (-110); market line now at our fair line -8.5, cushion gone.]",
-    "note_zh": "市场让分盘尼克斯 -7.5（-103，FanDuel/DraftKings/VegasInsider共识）对我们的公允让分 -8.5（由自估76%胜率换算，正态分差模型sd约12），过盘概率估53%。提醒：尼克斯本季让分盘4胜7负、近4次夜场作客步行者均未过盘。让分数据单独跟踪，不计入独赢战绩。【13:17盯盘更正：让分 -7.5（-103）→ -8.5（-110）；市场盘已到我们的公允让分-8.5，余量没了。】",
-    "status": "lost"
-   }
-  },
   {
    "id": "nhl-20261114-edm-tor",
    "sport": "nhl",
@@ -796,8 +742,8 @@
    "confidence": "high",
    "reasoning_en": "Self-estimated 39% vs ~33.5% market-implied (+195) — about +5.5 points of edge. Manchester United are 19th with one win in 11; Brentford are 6th and just won 4-0 at Everton, while United are missing Baleba, Sesko, Ugarte and Rashford, with Bruno Fernandes doubtful through illness.",
    "reasoning_zh": "自估39%对市场去水约33.5%（+195），错价约+5.5点。曼联联赛第19、11场仅1胜；布伦特福德第6、周一刚4-0埃弗顿，曼联缺巴莱巴、塞斯科、乌加特、拉什福德，B费病毒存疑。",
-   "status": "pending",
-   "score": null
+   "status": "won",
+   "score": "0-4"
   },
   {
    "id": "nba-20261128-orl-was",
@@ -813,8 +759,8 @@
    "confidence": "high",
    "reasoning_en": "Self-estimated 46% vs ~39.8% market-implied (+142) — about +6.2 points of edge. Washington won both meetings this season, by 9 and by 20; Orlando are missing Banchero, Isaac, Penda and Porter Jr., while Washington's top six scorers are all available. [Line watch 2026-11-28 16:14 EST FINAL SWEEP: moneyline consensus ~+142 (Action Network +142, Bleacher Report +142, DraftKings +145, FanDuel +148, BetMGM +140) vs +142 published - essentially unchanged, below the 20-pt threshold; spread still +3.5 (-104/-105) consensus, unchanged. Market de-juiced now ~39.7% vs our 46% - edge ~+6.3 pts, still above the 4-pt A-grade line. Injury report confirms the board: Banchero (ankle), Isaac (knee), Penda (hamstring) and Porter Jr. (conditioning) all OUT for Orlando as expected; Anthony Black (back) is questionable - if he sits, it helps Washington further. Washington's top six scorers all available; Vukcevic, Champagnie, Beekman and Watkins out (depth only). Official starting lineups not yet released (expected ~16:30). Pick stands - execute per the morning board. This is the final sweep for this game.]",
    "reasoning_zh": "自估46%对市场去水约39.8%（+142），错价约+6.2点。奇才本季两次交锋全胜，赢9分和20分；魔术缺班凯罗、艾萨克、彭达、波特，奇才前六得分手全部可用。【16:14盯盘更正（终扫）：独赢共识约+142（Action Network +142、Bleacher Report +142、DraftKings +145、FanDuel +148、BetMGM +140），与早盘+142基本持平，未达20点阈值；让分仍+3.5（-104/-105）共识未动。市场去水现约39.7%，自估46%，错价约+6.3点，仍在4点A级线之上。伤病报告与早盘一致：魔术班凯罗（脚踝）、艾萨克（膝）、彭达（腿筋）、波特（体能调整）全部缺阵；安东尼·布莱克（背部）出战成疑，若缺阵对我们更利。奇才前六得分手全部可用；武克切维奇、尚帕尼、比克曼、沃特金斯缺阵（轮换层级）。官方首发名单尚未公布（预计约16:30）。推荐不变，照原单执行。本场终扫完毕。】",
-   "status": "pending",
-   "score": null
+   "status": "lost",
+   "score": "91-116"
   },
   {
    "id": "nhl-20261128-wsh-stl",
@@ -830,8 +776,8 @@
    "confidence": "high",
    "reasoning_en": "Self-estimated 59% vs ~50.1% market-implied (-110) — about +8.9 points of edge. Goalie gap: Hofer .919/2.36 vs Thompson .879/3.37; St. Louis are 7-2-1 in their last 10 with 31 points vs Washington's 22, and the Capitals are missing Kyrou and Sandin. [Line watch 2026-11-28 12:14 EST: Goalie change — the board priced Hofer (.919/2.36) vs Thompson (.879/3.37), but BOTH played Friday (Hofer 25 saves in the 5-3 win over Dallas; Thompson 28/31 in the loss), and NHL.com projected lineups now list Jordan Binnington (.847, -9.6 GSAx, second-worst in the league) for St. Louis and Charlie Lindgren (.849) for Washington — multiple outlets agree (Action Network, nhlpredictions.ai 78%/86%, gridironandwine). The headline goalie gap is gone; both teams start their backup on the second night of a back-to-back. Our read slips to ~52-53%, edge now ~+2 to +3 pts vs market ~50.1% de-juiced, below the 4-pt A-grade line. Value thin — recommend abandoning, pending user's call. Moneyline consensus ~-110 (vs -110 published), no move; puck line still -1.5 (+210). Starters projected, not yet officially confirmed — final confirmation at the 18:14 sweep.] [Line watch 2026-11-28 18:14 EST FINAL SWEEP: moneyline consensus ~-110 (Action Network -110/-110, DraftKings -112, FanDuel -102) vs -110 published — essentially unchanged, below the 20-pt threshold; puck line still -1.5 (+210). Starters CONFIRMED: Jordan Binnington for St. Louis (coach Montgomery confirmed) and — NEW — Clay Stevenson for Washington (Capitals' official site; first start of the season, fifth NHL start; NOT Lindgren as projected). Stevenson is the No. 3 (claimed off waivers from Winnipeg a week ago; .870 in 4 starts with the Jets this season) replacing the struggling Lindgren (.849) — a small upgrade for St. Louis, but Lindgren was already well below average, so our read moves only to ~53-54% vs market ~50.2% de-juiced — edge ~+3 to +4 pts, still around/below the 4-pt A-grade line. The 12:14 abandon recommendation STANDS (reinforced). Kyrou and Sandin out for Washington as expected; no new core injury. This is the final sweep for this game.]",
    "reasoning_zh": "自估59%对市场去水约50.1%（-110），错价约+8.9点。门将差：霍弗.919/2.36对汤普森.879/3.37；蓝调近10场7-2-1、31分对首都人22分，首都人缺基鲁、桑丁。【12:14盯盘更正：门将换人——早盘按霍弗（.919/2.36）对汤普森（.879/3.37）定价，但两人昨晚都打满了（霍弗5-3胜达拉斯25扑；汤普森28/31告负），NHL官网预计阵容今晚为宾宁顿（.847，-9.6 GSAx，联盟倒数第二）对林德格伦（.849），多家一致（Action Network、nhlpredictions.ai 78%/86%、gridironandwine）。头号门将差距没了，两队背靠背第二夜都上替补门将。自估下修至约52-53%，错价约+2至+3点（市场去水约50.1%），跌破4点A级线，价值已薄，建议放弃，等用户定夺。独赢共识约-110（早盘-110）未动；让分仍-1.5（+210）。门将为预计、尚未官方确认，18:14终扫再核。】【18:14盯盘更正（终扫）：独赢共识约-110（Action Network -110/-110、DraftKings -112、FanDuel -102），与早盘-110基本持平、未达20点阈值；让分仍-1.5（+210）。门将最终确认：蓝调宾宁顿（主帅蒙哥马利确认）；首都人换三号门将史蒂文森（首都人官网确认，赛季首秀、生涯第5次NHL首发，不是预计的林德格伦）——史蒂文森（一周前从温尼伯豁免名单认领，本季在喷气机4次首发.870）顶替状态低迷的林德格伦（.849），对蓝调是小幅利好，但林德格伦本就远低于平均水准，自估仅上修至约53-54%，市场去水约50.2%，错价约+3至+4点，仍在4点A级线附近/之下。12:14的放弃建议不变（进一步确认）。首都人凯鲁与桑丁如预期缺阵；无新核心伤停。本场终扫完毕。】",
-   "status": "pending",
-   "score": null
+   "status": "lost",
+   "score": "1-4"
   },
   {
    "id": "nhl-20261128-nyi-phi",
@@ -847,8 +793,8 @@
    "confidence": "high",
    "reasoning_en": "Self-estimated 56% vs ~50.9% market-implied (-114) — about +5.1 points of edge. Sorokin is confirmed in net at .917/2.40 vs Vladar's .878/3.20; the Islanders have 29 points to Philadelphia's 26, and Michkov's status is unconfirmed after being scratched Friday. [Line watch 2026-11-28 11:14 EST: Matvei Michkov is CONFIRMED back in the Flyers lineup tonight (coach Rick Tocchet confirmed after Friday's game; scratched Friday for a team-rules violation) — the board's open question resolves against us; Owen Tippett is also expected back. Our read slips to ~53-54%, edge now ~+1.5 to +2.5 pts vs market ~51.6% de-juiced, below the 4-pt A-grade line. Value thin — recommend abandoning, pending user's call. Moneyline consensus ~-116/-117 (vs -114 published), a 2-3 pt drift, below the 20-pt threshold; Sorokin confirmed to start as expected; Joseph Woll expected for Philadelphia (not yet confirmed, .887 vs Vladar's .878).]",
    "reasoning_zh": "自估56%对市场去水约50.9%（-114），错价约+5.1点。索罗金已确认首发，.917/2.40对弗拉达尔.878/3.20；岛民29分对飞人26分，米奇科夫周五被雪藏后状态未确认。【11:14盯盘更正：飞人头号得分手米奇科夫确认今晚复出（主帅托切特赛后确认；周五因队内纪律被雪藏）——早盘悬念落定、对我们不利；蒂佩特预计复出。自估下修至约53-54%，错价约+1.5至+2.5点（市场去水约51.6%），跌破4点A级线，价值已薄，建议放弃，等用户定夺。独赢共识约-116/-117（早盘-114），仅漂移2-3点、未达20点阈值；索罗金如预期确认首发；飞人门将预计为沃尔（未官宣，.887略优于弗拉达尔.878）。】",
-   "status": "pending",
-   "score": null
+   "status": "won",
+   "score": "1-2"
   },
   {
    "id": "nhl-20261128-uta-dal",
@@ -864,14 +810,14 @@
    "confidence": "high",
    "reasoning_en": "Conditional — counts only if Jake Oettinger is confirmed as Dallas's starting goalie, otherwise void. Self-estimated 63% vs ~58.1% market-implied (-153) — about +4.9 points of edge. Oettinger .912/2.07 vs Vejmelka .867/3.23; Utah are missing Schmaltz, Schmidt, Marino and Carcone and are on the second night of a back-to-back after an overtime win. [Line watch 2026-11-28 14:14 EST: Jake Oettinger CONFIRMED to start (Stars' game-day guide on nhl.com; Stars radio analyst Bruce LeVine) — the condition is MET, so the pick is LIVE, not void. Moneyline consensus ~-153 (Action Network -150, DraftKings -155, StatMuse -153), unchanged from -153 published. Market de-juiced ~58.1% vs our 63% — edge still ~+4.9 pts, above the 4-pt A-grade line. Utah are expected to start Sebastian Cossa, not Vejmelka (.867) — Cossa has been the better goalie this season, so the goalie gap narrows a touch; final call at the 19:14 sweep once Utah's starter is confirmed. Schmaltz, Schmidt, Marino and Carcone still out for Utah as expected. Pick stands — execute per the morning board.] [Line watch 2026-11-28 19:47 EST FINAL SWEEP: moneyline consensus ~-150/-152 (Action Network -150, Fantasy Alarm -150 as of 18:24 ET, Bleacher Nation -152, Dunkel -155, StatMuse -153) vs -153 published — a 1-3 pt drift, below the 20-pt threshold; no spread block on this pick. Market de-juiced now ~57.8% vs our 63% — edge ~+5.2 pts, still above the 4-pt A-grade line. Starters: Jake Oettinger CONFIRMED for Dallas (Stars' game-day guide) — the condition is MET, so the pick is LIVE, not void. Utah's Sebastian Cossa is market-confirmed across 5 books and unanimously expected (nhl.com, Action Network) in place of Vejmelka (.867) — Cossa (.880, -4.4 GSAx) narrows the goalie gap a touch, trimming our read to ~62% and the edge to ~+4.2 pts, still above the line but thin; official warmup confirmation for Cossa not yet seen in reporting. Schmaltz, Schmidt, Marino and Carcone still out for Utah as expected; no new core injury. Pick stands — execute per the morning board. This is the final sweep for this game.]",
    "reasoning_zh": "条件单：奥廷格确认首发才成立，否则作废。自估63%对市场去水约58.1%（-153），错价约+4.9点。奥廷格.912/2.07对维梅尔卡.867/3.23；犹他缺施马尔茨、施密特、马里诺、卡尔科内，且背靠背第二场。【14:14盯盘更正：奥廷格确认首发（星队官网比赛日指南；星队电台分析师布鲁斯·莱文）——条件成立，本单有效、不是作废。独赢共识约-153（Action Network -150、DraftKings -155、StatMuse -153），与早盘-153持平。市场去水约58.1%，自估63%，错价仍约+4.9点，在4点A级线之上。犹他门将预计为科萨而非维梅尔卡（.867），科萨本季表现更好，门将差距会收窄一点；19:14终扫等犹他门将确认后再定最终自估。犹他施马尔茨、施密特、马里诺、卡尔科内仍缺阵，与预期一致。推荐不变，照原单执行。】【19:47盯盘更正（终扫）：独赢共识约-150/-152（Action Network -150、Fantasy Alarm -150（18:24）、Bleacher Nation -152、Dunkel -155、StatMuse -153），较早盘-153仅漂移1-3点、未达20点阈值；本单无让分块。市场去水现约57.8%，自估63%，错价约+5.2点，仍在4点A级线之上。门将：星队奥廷格确认首发（星队官网比赛日指南）——条件成立，本单有效、不是作废。犹他门将科萨获5家庄市确认、多家一致预计首发（nhl.com、Action Network），顶替维梅尔卡（.867）——科萨（.880，-4.4 GSAx）让门将差距收窄一点，自估下修至约62%、错价约+4.2点，仍在4点线之上但偏软；科萨的官方热身确认尚未见报。犹他施马尔茨、施密特、马里诺、卡尔科内仍缺阵，与预期一致；无新核心伤停。推荐不变，照原单执行。本场终扫完毕。】",
-   "status": "pending",
-   "score": null
+   "status": "won",
+   "score": "7-4"
   }
  ],
  "record": {
-  "asOf": "2026-11-27",
-  "wins": 69,
-  "losses": 52,
+  "asOf": "2026-11-28",
+  "wins": 72,
+  "losses": 54,
   "pushes": 0,
   "halfWins": 1,
   "roiPercent": null
