@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T09:11:08-05:00",
+ "generatedAt": "2026-12-01T12:14:00-05:00",
  "picks": [
   {
    "id": "nba-20261116-mem-was",
@@ -805,8 +805,8 @@
    "odds": 116,
    "odds_format": "american",
    "confidence": "medium",
-   "reasoning_en": "Conditional — counts only if Ilya Sorokin starts, otherwise void. Our 50% vs market 44.8% (de-juiced), +5.2 pts edge: Sorokin (.919, .917 last 10) holds a clear goalie edge over Markstrom (.896, .879 last 10), and the home team has won all of the last 5 meetings; the Islanders are missing two top-4 defencemen, so our read is capped at 50%.",
-   "reasoning_zh": "条件单：索罗金确认首发才成立，否则作废。自估50%对市场去水4.8%，错价+5.2点：索罗金（.919，近10场.917）对马克斯特伦（.896，近10场.879）门将优势明显，且近5次交锋主队全胜；岛民缺两名首发级后卫，自估已压至50%。",
+   "reasoning_en": "Conditional — counts only if Ilya Sorokin starts, otherwise void. Our 50% vs market 44.8% (de-juiced), +5.2 pts edge: Sorokin (.919, .917 last 10) holds a clear goalie edge over Markstrom (.896, .879 last 10), and the home team has won all of the last 5 meetings; the Islanders are missing two top-4 defencemen, so our read is capped at 50%. [Line watch 2026-12-01 12:14 EST: Ilya Sorokin is CONFIRMED to start (coach Peter DeBoer confirmed after Tuesday's morning skate; RotoWire/Newsday) — the condition is MET, so the pick is LIVE, not void. Moneyline consensus ~+114/+117 (TheSpread +117, DraftKings +114, wiseguyteam 15-book consensus +114/+118, sportsgambler +112) vs +116 published — essentially unchanged, below the 20-pt threshold; no spread block on this entry. Market de-juiced now ~44.8% vs our 50% — edge still ~+5.2 pts, above the 4-pt A-grade line. Markstrom expected for Florida. No new core injury (Barkov/Marchand returns were already priced in at board time). Pick stands — execute per the morning board. Final sweep at the 18:14 round.]",
+   "reasoning_zh": "条件单：索罗金确认首发才成立，否则作废。自估50%对市场去水4.8%，错价+5.2点：索罗金（.919，近10场.917）对马克斯特伦（.896，近10场.879）门将优势明显，且近5次交锋主队全胜；岛民缺两名首发级后卫，自估已压至50%。【12:14盯盘更正：索罗金确认首发（主帅德波尔晨训后确认；RotoWire/Newsday）——条件成立，本单有效、不作废。独赢共识约+114/+117（TheSpread +117、DraftKings +114、wiseguyteam 15家共识+114/+118、sportsgambler +112），与早盘+116基本持平、未达20点阈值；本条无让分块。市场去水现约44.8%，自估50%，错价约+5.2点，仍在4点A级线之上。黑豹门将预计为马克斯特伦。无新核心伤停（巴尔科夫/马尔尚复出早盘已计入）。推荐不变，照原单执行。终扫在18:14那轮。】",
    "status": "pending",
    "score": null
   },
