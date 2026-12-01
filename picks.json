@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T09:28:50-05:00",
+ "generatedAt": "2026-11-30T18:21:28-05:00",
  "picks": [
   {
    "id": "nhl-20261115-edm-phi",
@@ -805,18 +805,18 @@
    "odds": 102,
    "odds_format": "american",
    "confidence": "high",
-   "reasoning_en": "Our 57% vs market 47.2% (de-juiced), +9.8 pts raw edge - injury-driven, halved per rule to ~+4.9 pts, still above the line. Detroit are without Cunningham (24.2 ppg), Robinson (17.4 ppg), Duren, Prince and Okorie; Denver have Jokic and a full rotation. If Robinson returns, our read slips to ~54% and the halved edge to ~+3.4 pts.",
-   "reasoning_zh": "自估57%对市场去水47.2%，原始错价+9.8点；伤缺驱动按规矩减半后约+4.9点，过线。活塞缺坎宁安（24.2分）、罗宾逊（17.4分）、杜伦、普林斯、奥科里；掘金约基奇坐镇、阵容齐整。罗宾逊若复出，自估下修至约54%、折后错价约+3.4点。",
+   "reasoning_en": "Our 57% vs market 47.2% (de-juiced), +9.8 pts raw edge - injury-driven, halved per rule to ~+4.9 pts, still above the line. Detroit are without Cunningham (24.2 ppg), Robinson (17.4 ppg), Duren, Prince and Okorie; Denver have Jokic and a full rotation. If Robinson returns, our read slips to ~54% and the halved edge to ~+3.4 pts. [Line watch 2026-11-30 13:14 EST: spread moved +1.5 (-110) -> +2.5 (-115), a full 1.0-pt move in our favour — market line now 4.6 pts above our fair -2.1, cover estimate ~65%. Moneyline consensus ~+107/+108 vs +102 published (~5-6 pt drift, below threshold); halved edge ~+5.4 pts, still above the line. Robinson confirmed still OUT. Pick stands.] [Line watch 2026-11-30 18:20 EST FINAL SWEEP: moneyline consensus ~+107 (SI/DraftKings +109, DK Network +110, Action +104, BetMGM +105, FanDuel +108) vs +102 in the file - a ~5-pt drift, below the 20-pt threshold; spread still +2.5 (-115) consensus, unchanged from the 13:14 update. Market de-juiced now ~46.3% vs our 57% - halved edge ~+5.3 pts, still above the 4-pt A-grade line. Jokic is AVAILABLE (not on the ESPN injury report; the social video claiming him out is contradicted - ignored). NEW OPEN ITEM: Jamal Murray, Aaron Gordon, Christian Braun (illness) and DeMar DeRozan are all QUESTIONABLE (rest management on the second night of a back-to-back; coach Adelman said resting players is under discussion) - no final decision yet, and the official starting five is not yet released (expected ~18:30). If several sit, our read drops - watch the tip-off announcement. Detroit outs unchanged (Cunningham, Duren, Robinson, Prince, Okorie). Pick stands at the current price - execute per the morning board, with the rest question flagged. This is the final sweep for this game.]",
+   "reasoning_zh": "自估57%对市场去水47.2%，原始错价+9.8点；伤缺驱动按规矩减半后约+4.9点，过线。活塞缺坎宁安（24.2分）、罗宾逊（17.4分）、杜伦、普林斯、奥科里；掘金约基奇坐镇、阵容齐整。罗宾逊若复出，自估下修至约54%、折后错价约+3.4点。【13:14盯盘更正：让分 +1.5（-110）→ +2.5（-115），整整移动1.0分、对我们利好，市场盘现高于公允盘-2.1约4.6分，过盘概率估约65%。独赢共识约+107/+108，较早盘+102漂移约5-6点、未达阈值；折后错价约+5.4点，仍在4点线之上。罗宾逊确认继续缺阵。推荐不变。】【18:20盯盘更正（终扫）：独赢共识约+107（SI/DraftKings +109、DK Network +110、Action +104、BetMGM +105、FanDuel +108），较文件内+102仅漂移约5点、未达20点阈值；让分仍+2.5（-115）共识未动（13:14已更新）。市场去水现约46.3%，自估57%，折后错价约+5.3点，仍在4点A级线之上。约基奇确认可出战（不在ESPN伤病名单；社媒称其缺阵的视频已被证伪，不采信）。新悬念：穆雷、戈登、布劳恩（生病）、德罗赞四人均列存疑（背靠背第二夜轮休管理；主帅阿德尔曼称轮休正在讨论中），尚未最终决定，官方首发名单尚未公布（预计约18:30）。若多人轮休自估将下修，开球前留意官宣。活塞缺阵未变（坎宁安、杜伦、罗宾逊、普林斯、奥科里）。当前价推荐不变，照原单执行，但轮休悬念已标出。本场终扫完毕。】",
    "status": "pending",
    "score": null,
    "spread": {
     "selection": "Denver Nuggets",
-    "line": 1.5,
-    "odds": -110,
+    "line": 2.5,
+    "odds": -115,
     "fair_line": -2.1,
-    "cover_prob": 62,
-    "note_en": "Market spread Nuggets +1.5 (-110, consensus) vs our fair line -2.1 (derived from the 57% win estimate, normal margin model sd~12); cover estimate 62%. Spread data - tracked separately from the moneyline record.",
-    "note_zh": "市场让分盘掘金+1.5（-110，共识）对我们的公允让分-2.1（由自估57%胜率换算，正态分差模型sd约12），过盘概率估62%。让分数据单独跟踪，不计入独赢战绩。",
+    "cover_prob": 65,
+    "note_en": "Market spread Nuggets +1.5 (-110, consensus) vs our fair line -2.1 (derived from the 57% win estimate, normal margin model sd~12); cover estimate 62%. Spread data - tracked separately from the moneyline record. [Line watch 2026-11-30 13:14 EST: spread moved +1.5 (-110) -> +2.5 (-115) (consensus; DraftKings +2.5 (-115), BetMGM +2.5 (-115), Action +2.5 (-118), FanDuel +2.5) — a full 1.0-pt move in our favour; market line now 4.6 pts above our fair line -2.1 (was 3.6 pts), cover estimate ~65% (was 62%). Moneyline consensus ~+107/+108 vs +102 published, a ~5-6 pt drift, below the 20-pt threshold; market de-juiced ~46.1% vs our 57% — halved edge ~+5.4 pts, still above the 4-pt A-grade line. Robinson confirmed still OUT (Fox Sports Radio) — the board's return watch item resolves in our favour; Cunningham out indefinitely, Duren/Prince out as expected. Jokic healthy (multiple reliable sources); one social video claiming Jokic out is contradicted — ignored. Pick stands.]",
+    "note_zh": "市场让分盘掘金+1.5（-110，共识）对我们的公允让分-2.1（由自估57%胜率换算，正态分差模型sd约12），过盘概率估62%。让分数据单独跟踪，不计入独赢战绩。【13:14盯盘更正：让分 +1.5（-110）→ +2.5（-115）（共识；DraftKings +2.5（-115）、BetMGM +2.5（-115）、Action +2.5（-118）、FanDuel +2.5），整整移动1.0分、对我们利好；市场盘现高于公允盘-2.1约4.6分（原3.6分），过盘概率估约65%（原62%）。独赢共识约+107/+108，较早盘+102漂移约5-6点、未达20点阈值；市场去水约46.1%，自估57%，折后错价约+5.4点，仍在4点A级线之上。罗宾逊确认继续缺阵（Fox Sports Radio），早盘复出悬念落定、对我们利好；坎宁安无限期缺阵、杜伦/普林斯缺阵如预期。约基奇健康（多家可靠来源）；一条社媒视频称约基奇缺阵已被证伪，不采信。推荐不变。】",
     "status": "pending"
    }
   },
@@ -832,8 +832,8 @@
    "odds": 130,
    "odds_format": "american",
    "confidence": "medium",
-   "reasoning_en": "Conditional - counts only if Anthony Davis plays, otherwise void. Our 46% (Davis playing) vs market 41.5% (de-juiced), +4.5 pts edge, right on the line: Charlotte have lost seven straight, are 3-7 at home losing by 11 a game, and are without Schroder; Washington have a new head coach (Adam Caporn) for his first game. If Davis sits, our read slips to ~44% and the edge to ~+2.5 pts.",
-   "reasoning_zh": "条件单：安东尼·戴维斯确认出战才成立，否则作废。自估46%（戴维斯出战前提）对市场去水41.5%，错价+4.5点，擦线过关：黄蜂7连败、主场3胜7负场均输11分，缺施罗德；奇才换帅首秀（亚当·卡彭）。戴维斯若不出战，自估下修至约44%、错价约+2.5点。",
+   "reasoning_en": "Conditional - counts only if Anthony Davis plays, otherwise void. Our 46% (Davis playing) vs market 41.5% (de-juiced), +4.5 pts edge, right on the line: Charlotte have lost seven straight, are 3-7 at home losing by 11 a game, and are without Schroder; Washington have a new head coach (Adam Caporn) for his first game. If Davis sits, our read slips to ~44% and the edge to ~+2.5 pts. [Line watch 2026-11-30 11:14 EST: Anthony Davis is CLEARED from the official NBA injury report (missed Saturday ill; not listed on Monday's official report as of Nov 29 22:45 ET; Fox Sports Radio Charlotte) — the condition is CONFIRMED, so the pick is LIVE, not void. Moneyline consensus ~+130 (Sportshub +130, FanDuel +136, SportyTrader +125) vs +130 published — essentially unchanged, below the 20-pt threshold; spread still +3.5 (-110) consensus, unchanged. Market de-juiced now ~40.3-41.5% vs our 46% — edge ~+4.5 to +5.7 pts, still above the 4-pt A-grade line. Pick stands. Final sweep at the 18:14 round will confirm the starting five.] [Line watch 2026-11-30 18:20 EST FINAL SWEEP: moneyline consensus ~+130 (Sportshub +130, Athlon +128, SI/DraftKings +136, SportyTrader +125) vs +130 in the file - unchanged, below the 20-pt threshold; spread still +3.5 (-110) consensus, unchanged. Market de-juiced now ~41.8% vs our 46% - edge ~+4.2 pts, still above the 4-pt A-grade line. Condition CONFIRMED: Anthony Davis is cleared from the official injury report and is in the expected starting five (Trae Young, Kyshawn George, AJ Dybantsa, Davis, Alex Sarr per NBA.com/FantasyData) - the pick is LIVE, not void. Official starting fives not yet formally released (expected ~18:30), but Davis's availability is settled. No new core injury; Charlotte's known outs (Schroder, Knueppel) unchanged. Pick stands - execute per the morning board. This is the final sweep for this game.]",
+   "reasoning_zh": "条件单：安东尼·戴维斯确认出战才成立，否则作废。自估46%（戴维斯出战前提）对市场去水41.5%，错价+4.5点，擦线过关：黄蜂7连败、主场3胜7负场均输11分，缺施罗德；奇才换帅首秀（亚当·卡彭）。戴维斯若不出战，自估下修至约44%、错价约+2.5点。【11:14盯盘更正：安东尼·戴维斯已从官方伤病名单移除（周六因病缺阵；截至11月29日22:45的周一官方报告未列其名，Fox Sports Radio Charlotte）——条件成立，本单有效、不作废。独赢共识约+130（Sportshub +130、FanDuel +136、SportyTrader +125），与早盘+130基本持平、未达20点阈值；让分仍+3.5（-110）共识未动。市场去水现约40.3-41.5%，自估46%，错价约+4.5至+5.7点，仍在4点A级线之上，推荐不变。终扫在18:14那轮确认首发阵容。】【18:20盯盘更正（终扫）：独赢共识约+130（Sportshub +130、Athlon +128、SI/DraftKings +136、SportyTrader +125），与文件内+130持平、未达20点阈值；让分仍+3.5（-110）共识未动。市场去水现约41.8%，自估46%，错价约+4.2点，仍在4点A级线之上。条件成立：戴维斯已从官方伤病名单移除，且在预计首发阵容中（特雷·杨、乔治、戴班萨、戴维斯、萨尔，NBA官网/FantasyData预计首发），本单有效、不作废。官方首发名单尚未正式公布（预计约18:30），但戴维斯出战已定。无新核心伤停；黄蜂已知缺阵（施罗德、克努佩尔）未变。推荐不变，照原单执行。本场终扫完毕。】",
    "status": "pending",
    "score": null,
    "spread": {
