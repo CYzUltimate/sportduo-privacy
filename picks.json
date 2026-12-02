@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T12:14:00-05:00",
+ "generatedAt": "2026-12-01T16:37:00-05:00",
  "picks": [
   {
    "id": "nba-20261116-mem-was",
@@ -819,11 +819,11 @@
    "start_time": "2026-12-01T19:30:00",
    "market": "moneyline",
    "selection": "Atlanta Hawks",
-   "odds": 114,
+   "odds": 140,
    "odds_format": "american",
    "confidence": "high",
-   "reasoning_en": "Conditional — counts only if Giannis Antetokounmpo does NOT play, otherwise void. Our 53% (Giannis out) vs market 44.9% (de-juiced), +8.1 pts edge: Atlanta have won six straight and top the Southeast; without Giannis (28.5 ppg) Miami lose their centerpiece. If Giannis plays, our read slips to ~44% and the edge is gone.",
-   "reasoning_zh": "条件单：字母哥不出战才成立，否则作废。自估53%（字母哥不出战前提）对市场去水4.9%，错价+8.1点：老鹰6连胜、东南区第一；没有字母哥（28.5分），热火失去核心。若字母哥出战，自估下修至约44%、错价归零。",
+   "reasoning_en": "Conditional — counts only if Giannis Antetokounmpo does NOT play, otherwise void. Our 53% (Giannis out) vs market 44.9% (de-juiced), +8.1 pts edge: Atlanta have won six straight and top the Southeast; without Giannis (28.5 ppg) Miami lose their centerpiece. If Giannis plays, our read slips to ~44% and the edge is gone. [Line watch 2026-12-01 13:14 EST: Giannis Antetokounmpo has been UPGRADED to probable for tonight (left posterior tibialis tightness; NBC Sports/Rotoworld, Tuesday afternoon) — he is now likely to play. The condition (Giannis does NOT play) is NOT yet confirmed either way — probable is not a final decision — but the market is already pricing him in: moneyline consensus ~+100/+105 (DraftKings +100, Action +105, BetMGM +100, FanDuel +100) vs +114 published, a 9-14 pt drift, below the 20-pt threshold; market de-juiced now ~46.7% vs our 53% (Giannis out) — edge would still be ~+6 pts IF he sits, but ~-3 pts if he plays, i.e. void. Final call at the 19:14 sweep when the official status/lineup is known — do not treat this pick as live until then.] [Line watch 2026-12-01 16:35 EST: moneyline corrected +114 -> +140 (consensus; DraftKings +143, FanDuel +138/+140, BetMGM +145, Caesars +137, Fanatics +140, ProphetX +146; vig-free consensus +152) — a 26-pt move, above the 20-pt threshold; spread also moved Heat -1.5 -> -3.5. Market de-juiced now ~40% vs our 53% (Giannis out) — edge would be ~+13 pts IF he sits, but the condition is still undecided: Giannis remains PROBABLE (left posterior tibialis tightness; upgraded Tuesday afternoon), not confirmed in or out. If he plays, the pick is void per the condition. NEW watch item: Nickeil Alexander-Walker (illness) is questionable for Atlanta. Final call at the 19:14 sweep when the official status/lineup is known.]",
+   "reasoning_zh": "条件单：字母哥不出战才成立，否则作废。自估53%（字母哥不出战前提）对市场去水4.9%，错价+8.1点：老鹰6连胜、东南区第一；没有字母哥（28.5分），热火失去核心。若字母哥出战，自估下修至约44%、错价归零。【13:14盯盘更正：字母哥已上调为大概率出战（左胫后肌紧张；NBC Sports/Rotoworld，周二下午）——目前看很可能打。条件（字母哥不出战）尚未最终确认也未作废——probable不是最终决定——但市场已按他出战定价：独赢共识约+100/+105（DraftKings +100、Action +105、BetMGM +100、FanDuel +100），较早盘+114漂移9-14点、未达20点阈值；市场去水现约46.7%，自估53%（字母哥不出战时），若他缺阵错价约+6点、仍站得住，若他出战则约-3点、作废。最终判定等19:14终扫官方名单——在此之前别把这单当有效单。】【16:35盯盘更正：独赢赔率 +114 → +140（共识；DraftKings +143、FanDuel +138/+140、BetMGM +145、凯撒+137、Fanatics +140、ProphetX +146；去水共识+152），移动26点、超过20点阈值；让分亦从热火-1.5移至-3.5。市场去水现约40%，自估53%（字母哥不出战时），若他缺阵错价约+13点、仍在A级线之上；但条件尚未定论：字母哥仍为大概率出战（左胫后肌紧张，周二下午上调），未确认出战或缺阵。若他出战，本单按条件作废。新关注点：老鹰亚历山大-沃克（生病）列为存疑。最终判定等19:14终扫官方名单。】",
    "status": "pending",
    "score": null
   },
