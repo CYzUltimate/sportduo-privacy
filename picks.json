@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-05T09:17:31-05:00",
+ "generatedAt": "2026-12-05T14:57:00-05:00",
  "picks": [
   {
    "id": "soc-20261120-lehavre-troyes-ligue-1",
@@ -694,25 +694,8 @@
    "odds": -111,
    "odds_format": "american",
    "confidence": "medium",
-   "reasoning_en": "Our 55% vs market 49.8% (de-juiced), +5.2 pts. Real Sociedad have lost four straight in all competitions, conceding 13, including 0-4 at home to Real Madrid; Villarreal are on three straight wins, back home after nearly a month away, and lead the last 10 meetings 5-1-4 (won the last two). Risks: Villarreal are only 2-1-3 at home, face a UCL tie in three days (rotation risk), and miss Vega; at 54% our edge would fall to +4.2 pts.",
-   "reasoning_zh": "自估55%对市场去水49.8%，错价+5.2点。皇家社会各项赛事4连败、丢13球，周中主场0-4负皇马；比利亚雷亚尔3连胜、时隔近一个月重回主场，近10次交锋5胜1平4负、近2次全胜。风险：黄潜主场仅2-1-3、3天后有欧冠轮换风险、缺韦加；自估若为54%则错价+4.2点。",
-   "status": "pending",
-   "score": null
-  },
-  {
-   "id": "nhl-20261205-newjersey-pittsburgh",
-   "sport": "nhl",
-   "league": "nhl",
-   "home_team": "Pittsburgh Penguins",
-   "away_team": "New Jersey Devils",
-   "start_time": "2026-12-05T15:00:00",
-   "market": "moneyline",
-   "selection": "New Jersey Devils",
-   "odds": -148,
-   "odds_format": "american",
-   "confidence": "high",
-   "reasoning_en": "Conditional — counts only if Connor Hellebuyck is confirmed to start, otherwise void. Our 63-65% vs market 57.3% (de-juiced), +6-8 pts edge: New Jersey are 21-8-0 on a six-game win streak, Hellebuyck is 12-1-0 (.911, .937 over his last 5) with 9 of the last 10 starts, and Pittsburgh (10-16-2, bottom of the Metropolitan) project Silovs (.876). Hellebuyck is not yet confirmed — only Jake Allen skated at Friday practice, and New Jersey may save Hellebuyck for Monday's Rangers game; if Allen starts, our read falls to ~55% and the edge is gone.",
-   "reasoning_zh": "条件单：赫莱布伊克确认首发才成立，否则作废。自估63-65%对市场去水57.3%，错价+6-8点：新泽西21-8-0、6连胜，赫莱布伊克12-1-0（.911，近5场.937）、近10场首发9场；企鹅10-16-2垫底， projected 门将西洛夫斯.876。风险：赫莱布伊克未官宣——周五训练只有艾伦参加，魔鬼可能为周一对游骑兵留力；若艾伦首发，自估回落至约55%、错价归零。",
+   "reasoning_en": "Our 55% vs market 49.8% (de-juiced), +5.2 pts. Real Sociedad have lost four straight in all competitions, conceding 13, including 0-4 at home to Real Madrid; Villarreal are on three straight wins, back home after nearly a month away, and lead the last 10 meetings 5-1-4 (won the last two). Risks: Villarreal are only 2-1-3 at home, face a UCL tie in three days (rotation risk), and miss Vega; at 54% our edge would fall to +4.2 pts. [Line watch 2026-12-05 12:14 EST FINAL SWEEP: moneyline consensus ~-105/-110 (Fanatics -105, Hard Rock -105, DraftKings -105, FanDuel -110, BetMGM -110, Polymarket -111) vs -111 published — a 1-6 pt drift, below the 20-pt threshold; no spread block on this pick. Market de-juiced now ~49% vs our 55% — edge ~+6 pts, still above the 4-pt A-grade line. Starting XIs: OddsChecker lists a confirmed XI with UCL rotation — Gerard Moreno and Ayoze Pérez on the bench, Mikautadze and Oluwaseyi up front; other outlets still show probable XIs with differences (e.g. Comesaña / Sarr / Kubo), so the official team sheet is not uniformly confirmed across sources. No new core injury: Real Sociedad still without Barrenetxea, Herrera and Odriozola as expected (Óskarsson and Fort doubtful); Villarreal still without Foyth, Veiga, Diatta and Akhomach. Pick stands — execute per the morning board. This is the final sweep for this game.]",
+   "reasoning_zh": "自估55%对市场去水49.8%，错价+5.2点。皇家社会各项赛事4连败、丢13球，周中主场0-4负皇马；比利亚雷亚尔3连胜、时隔近一个月重回主场，近10次交锋5胜1平4负、近2次全胜。风险：黄潜主场仅2-1-3、3天后有欧冠轮换风险、缺韦加；自估若为54%则错价+4.2点。【12:14盯盘更正（终扫）：独赢共识约-105/-110（Fanatics -105、Hard Rock -105、DraftKings -105、FanDuel -110、BetMGM -110、Polymarket -111），较早盘-111仅漂移1-6点、未达20点阈值；本单无让分块。市场去水现约49%，自估55%，错价约+6点，仍在4点A级线之上。首发阵容：OddsChecker 刊出确认名单并有欧冠轮换——赫拉德·莫雷诺与阿约塞·佩雷斯替补，米考塔泽与奥卢瓦塞伊首发；但其他渠道仍显示预计阵容且存在出入（如科梅萨尼亚/萨尔/久保健英），官方名单未在各渠道统一确认。无新核心伤停：皇家社会仍缺巴雷内切亚、埃雷拉、奥德里奥索拉（在预期内；奥斯卡松与福特存疑）；比利亚雷亚尔仍缺福伊特、韦加、迪亚塔、阿霍马赫。推荐不变，照原单执行。本场终扫完毕。】",
    "status": "pending",
    "score": null
   }
